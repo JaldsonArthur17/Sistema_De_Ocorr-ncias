@@ -7,10 +7,7 @@ import { AlunoController } from './aluno.controller';
 import { OcorrenciaModule } from '../ocorrencia/ocorrencia.module';
 
 @Module({
-  imports: [
-    TypeOrmModule.forFeature([Aluno]),
-    OcorrenciaModule,
-  ],
+  imports: [TypeOrmModule.forFeature([Aluno]), OcorrenciaModule],
   controllers: [AlunoController],
   providers: [AlunoService],
   exports: [AlunoService],

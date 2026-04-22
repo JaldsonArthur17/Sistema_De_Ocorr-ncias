@@ -1,5 +1,5 @@
-import {Controller, Get, Req} from '@nestjs/common';
-import{ResponsavelService} from './responsavel.service';
+import { Controller, Get, Req } from '@nestjs/common';
+import { ResponsavelService } from './responsavel.service';
 
 @Controller('responsavel')
 export class ResponsavelController {

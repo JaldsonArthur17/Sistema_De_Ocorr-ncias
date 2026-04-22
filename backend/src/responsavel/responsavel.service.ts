@@ -23,13 +23,12 @@ export class ResponsavelService {
 
   async findOneById(id: number): Promise<Responsavel | null> {
     return this.responsavelRepository.findOneBy({ id });
-    
   }
 
   async findFilhoByResponsavelId(responsavelId: number): Promise<Aluno[]> {
     const responsavel = await this.responsavelRepository.findOne({
       where: { id: responsavelId },
-      relations: ['alunos'], 
+      relations: ['alunos'],
     });
 
     return responsavel?.alunos || [];
